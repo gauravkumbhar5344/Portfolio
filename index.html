@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Gaurav Kumbhar — GenAI Engineer specializing in LLMs, RAG pipelines, and production AI systems." />
+  <title>Gaurav Kumbhar — GenAI Engineer Portfolio</title>
+  <link rel="icon" type="image/png" href="/docs/portfollio_logo.png">
+
+  <!-- Fonts -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Syne:wght@400;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;1,9..40,300&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ══ Custom Cursor ══ -->
+  <div id="cursor"></div>
+  <div id="cursor-ring"></div>
+
+  <!-- ══ Neural Background Canvas ══ -->
+  <canvas id="neural-canvas"></canvas>
+
+  <!-- ══════════════════════════════════
+       NAVIGATION
+  ══════════════════════════════════ -->
+  <nav id="navbar">
+    <div class="container">
+      <a class="nav-logo" href="#"><span>// </span>GK-SPACE</a>
+      <ul class="nav-links">
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#education">Education</a></li>
+      </ul>
+      <a class="nav-cta"
+         href="mailto:kgaurav5344@gmail.com"
+         onclick="window.open('https://mail.google.com/mail/?view=cm&fs=1&to=kgaurav5344@gmail.com','_blank')">
+        Let's Talk →
+      </a>
+    </div>
+  </nav>
+
+  <!-- ══════════════════════════════════
+       SECTION 01 — HERO
+  ══════════════════════════════════ -->
+  <section id="hero">
+    <div class="container">
+      <div class="hero-grid">
+
+        <!-- Left: Text Content -->
+        <div class="hero-content">
+          <div class="hero-tag">Available for Opportunities</div>
+
+          <h1 class="hero-name">
+            Gaurav <span class="highlight">Kumbhar</span>
+          </h1>
+
+          <!-- Role cycles via JS typewriter -->
+          <p class="hero-role"></p>
+
+          <p class="hero-bio">
+            I build intelligent systems that <em>think, reason, and create</em>
+            specializing in large language models, RAG pipelines, and
+            production-grade AI applications. Turning frontier research into
+            real-world impact.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn-primary">View Projects →</a>
+            <a href="/docs/GAURAV_KUMBHAR_7218824969_RESUME.pdf" class="btn-ghost" download>↓ Resume</a>
+          </div>
+
+          <!-- Social Links -->
+          <div class="social-strip">
+            <!-- GitHub -->
+            <a href="https://github.com/gauravkumbhar5344" target="_blank" class="social-link" title="GitHub" aria-label="GitHub">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+            </a>
+            <!-- WhatsApp -->
+            <a href="https://wa.me/+917218824969" target="_blank" class="social-link wa" title="WhatsApp" aria-label="WhatsApp">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            </a>
+            <!-- LinkedIn -->
+            <a href="https://linkedin.com/in/gaurav-kumbhar-1b814921b" target="_blank" class="social-link li" title="LinkedIn" aria-label="LinkedIn">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right: Profile Card -->
+        <div class="hero-visual fade-up">
+          <div class="profile-card">
+            <div class="profile-img-wrap">
+              <img src="docs/20250419_150931.heic" alt="Gaurav Kumbhar — GenAI Engineer" />
+            </div>
+            <div class="profile-overlay">
+              <div class="profile-badge">🤖 GenAI Engineer</div>
+              <p class="profile-location">📍 Mumbai, India · Open to Remote</p>
+            </div>
+          </div>
+
+          <!-- Floating Stats -->
+          <div class="floating-stats">
+            <div class="stat-pill">
+              <span class="num">2+</span>
+              <span class="lbl">Years in AI/ML</span>
+            </div>
+            <div class="stat-pill">
+              <span class="num">12+</span>
+              <span class="lbl">AI Projects</span>
+            </div>
+            <div class="stat-pill">
+              <span class="num">10M+</span>
+              <span class="lbl">Tokens Processed</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════
+       SECTION 02 — SKILLS
+  ══════════════════════════════════ -->
+  <section id="skills">
+    <div class="container">
+      <div class="section-label">// 02 — Capabilities</div>
+      <h2 class="section-title">Skills &amp; Tools</h2>
+      <div class="divider"></div>
+
+      <div class="skills-grid">
+
+        <div class="skill-card fade-up">
+          <span class="skill-icon">🧠</span>
+          <div class="skill-category">Core AI</div>
+          <div class="skill-name">Large Language Models</div>
+          <div class="skill-tags">
+            <span class="tag">GPT-4o</span><span class="tag">Claude 3</span>
+            <span class="tag">Gemini</span><span class="tag">Llama 3</span>
+            <span class="tag">Mistral</span><span class="tag">Fine-tuning</span>
+          </div>
+        </div>
+
+        <div class="skill-card fade-up">
+          <span class="skill-icon">🔗</span>
+          <div class="skill-category">Frameworks</div>
+          <div class="skill-name">GenAI Stack</div>
+          <div class="skill-tags">
+            <span class="tag">LangChain</span><span class="tag">LangGraph</span><span class="tag">LlamaIndex</span>
+            <span class="tag">Haystack</span><span class="tag">CrewAI</span>
+            <span class="tag">AutoGen</span><span class="tag">ADK</span>
+          </div>
+        </div>
+
+        <div class="skill-card fade-up">
+          <span class="skill-icon">📦</span>
+          <div class="skill-category">Vector &amp; Search</div>
+          <div class="skill-name">RAG &amp; Retrieval</div>
+          <div class="skill-tags">
+            <span class="tag">Pinecone</span><span class="tag">Weaviate</span>
+            <span class="tag">ChromaDB</span><span class="tag">FAISS</span>
+            <span class="tag">Qdrant</span><span class="tag">AstraDB</span>
+          </div>
+        </div>
+
+        <div class="skill-card fade-up">
+          <span class="skill-icon">🛠️</span>
+          <div class="skill-category">Engineering</div>
+          <div class="skill-name">MLOps &amp; Deployment</div>
+          <div class="skill-tags">
+            <span class="tag">FastAPI</span><span class="tag">Docker</span>
+            <span class="tag">Watsonx.ai</span><span class="tag">AZURE.AI</span>
+            <span class="tag">AWS Bedrock</span>
+          </div>
+        </div>
+
+        <div class="skill-card fade-up">
+          <span class="skill-icon">🐍</span>
+          <div class="skill-category">Languages</div>
+          <div class="skill-name">Programming</div>
+          <div class="skill-tags">
+            <span class="tag">Python</span><span class="tag">C++</span>
+            <span class="tag">SQL</span><span class="tag">Bash</span>
+          </div>
+        </div>
+
+        <div class="skill-card fade-up">
+          <span class="skill-icon">🎯</span>
+          <div class="skill-category">Specialization</div>
+          <div class="skill-name">Prompt Engineering</div>
+          <div class="skill-tags">
+            <span class="tag">Chain-of-Thought</span><span class="tag">Few-shot</span>
+            <span class="tag">RLHF</span><span class="tag">DSPy</span>
+            <span class="tag">Evals</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════
+       SECTION 03 — PROJECTS
+  ══════════════════════════════════ -->
+  <section id="projects">
+    <div class="container">
+      <div class="section-label">// 03 — Work</div>
+      <h2 class="section-title">Featured Projects</h2>
+      <div class="divider"></div>
+
+      <div class="projects-grid">
+
+        <div class="project-card featured fade-up">
+  <div class="project-glow"></div>
+  <div class="project-num">01 — FEATURED</div>
+  <h3 class="project-title">M&A Due Diligence Multi-Agent System</h3>
+  <p class="project-desc">
+    Architected an agentic AI platform for end-to-end mergers & acquisitions due diligence
+    using LangGraph with four specialized sub-agents (financial, HR, legal, social media)
+    coordinated by a supervisor agent. Automates SME-rule-based document analysis across
+    two user personas, generates green/red flag reports with an acquisition confidence score,
+    and provides a RAG-powered chatbot for querying analyzed records.
+  </p>
+  <div class="project-stack">
+    <span class="stack-chip chip-green">LangGraph</span>
+    <span class="stack-chip chip-purple">GPT-4o</span>
+    <span class="stack-chip chip-green">RAG / Pinecone</span>
+    <span class="stack-chip chip-red">Streamlit</span>
+    <span class="stack-chip chip-purple">CrewAI</span>
+    <span class="stack-chip chip-green">FastAPI</span>
+  </div>
+  <a href="https://github.com/gauravkumbhar5344" target="_blank" class="project-link">View on GitHub →</a>
+</div>
+
+        
+
+        <div class="project-card fade-up">
+  <div class="project-num">02</div>
+  <h3 class="project-title">AI-Powered Meeting Minutes Generator</h3>
+  <p class="project-desc">
+    Upload any corporate meeting recording and instantly receive a structured minutes report —
+    discussion summary, pending actions, and key decisions. Transcribes audio using OpenAI
+    Whisper, then applies adaptive summarization: Stuff, Map-Reduce, or a Hybrid approach
+    selected automatically based on transcript length. Includes a transcript-grounded chatbot
+    for post-meeting Q&amp;A against the full meeting context.
+  </p>
+  <div class="project-stack">
+    <span class="stack-chip chip-green">Whisper</span>
+    <span class="stack-chip chip-purple">LangChain</span>
+    <span class="stack-chip chip-green">Map-Reduce</span>
+    <span class="stack-chip chip-red">Streamlit</span>
+    <span class="stack-chip chip-purple">FAISS</span>
+    <span class="stack-chip chip-green">GPT-4o</span>
+  </div>
+  <a href="https://github.com/gauravkumbhar5344" target="_blank" class="project-link">View on GitHub →</a>
+</div>
+
+
+        <div class="project-card fade-up">
+          <div class="project-num">03</div>
+          <h3 class="project-title">PII Masking &amp; Data Privacy Pipeline</h3>
+          <p class="project-desc">
+            Enterprise-grade PII detection and masking pipeline to anonymize sensitive entities
+            (names, Aadhaar, PAN, bank details) in documents before LLM processing — ensuring
+            regulatory compliance.
+          </p>
+          <div class="project-stack">
+            <span class="stack-chip chip-green">Python</span>
+            <span class="stack-chip chip-purple">spaCy</span>
+            <span class="stack-chip chip-red">Presidio</span>
+          </div>
+          <a href="https://github.com/gauravkumbhar5344" target="_blank" class="project-link">View on GitHub →</a>
+        </div>
+
+
+
+        <div class="project-card fade-up">
+          <div class="project-num">04</div>
+          <h3 class="project-title">Production RAG – Loan Process Advisor</h3>
+          <p class="project-desc">
+            Full-stack GenAI loan advisory system using hybrid RAG over banking policy
+            documents with external Google Search API for real-time eligibility checks.
+          </p>
+          <div class="project-stack">
+            <span class="stack-chip chip-green">LangChain</span>
+            <span class="stack-chip chip-purple">ChromaDB</span>
+            <span class="stack-chip chip-red">Groq API</span>
+          </div>
+          <a href="https://github.com/gauravkumbhar5344" target="_blank" class="project-link">View on GitHub →</a>
+        </div>
+
+
+
+
+
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════
+       SECTION 04 — EXPERIENCE
+  ══════════════════════════════════ -->
+  <section id="experience">
+    <div class="container">
+      <div class="section-label">// 04 — Career</div>
+      <h2 class="section-title">Work Experience</h2>
+      <div class="divider"></div>
+
+      <div class="exp-timeline">
+
+        <div class="exp-item fade-up">
+          <div class="exp-dot"></div>
+          <div class="exp-period">Dec 2024 — Present</div>
+          <div class="exp-role">GenAI Engineer</div>
+          <div class="exp-company">@ <span>Tata Consultancy Services</span> &nbsp;·&nbsp; Thane, Mumbai, India</div>
+          <p class="exp-desc">
+            AI Engineer at TCS contributing to enterprise-grade LLM applications across multiple client engagements.
+            Built and optimized scalable RAG pipelines, multi-agent orchestration systems, and agentic AI workflows
+            for banking, financial services, and enterprise automation use cases.
+          </p>
+          <div class="exp-achievements">
+            <span class="achieve-tag">🏆 AI Friday Hackathon Winner</span>
+            <span class="achieve-tag">🎯 Regional Finalist</span>
+            <span class="achieve-tag">↑ 40% query accuracy</span>
+            <span class="achieve-tag">↓ 60% hallucination rate</span>
+          </div><br>
+          <p class="exp-desc">
+            Winner – AI Friday Hackathon (TCS 2025): Secured first place by developing an agentic AI solution
+            using LangGraph for Financial Advisor Multi-Agent System.
+          </p><br>
+          <p class="exp-desc">
+            Regional Finalist – AI Friday Hackathon (TCS 2025): Represented the team at regional finals,
+            presenting AI-Powered Multi-Agent Due Diligence Platform for Mergers & Acquisitions to senior technical leadership across regions.
+          </p>
+        </div>
+
+        <div class="exp-item fade-up">
+          <div class="exp-dot"></div>
+          <div class="exp-period">Oct 2023 — Jul 2024</div>
+          <div class="exp-role">Machine Learning Intern</div>
+          <div class="exp-company">@ <span>SenseSemi Technologies Pvt Ltd</span> &nbsp;·&nbsp; Bengaluru, India</div>
+          <p class="exp-desc">
+            Worked on a cardiovascular disease (CVD) detection application using iris images, applying deep learning
+            and computer vision techniques with OpenCV Headless and MediaPipe. Built and deployed small-scale
+            backend REST APIs using FastAPI to serve ML model predictions.
+          </p>
+          <div class="exp-achievements">
+            <span class="achieve-tag">Computer Vision</span>
+            <span class="achieve-tag">FastAPI REST APIs</span>
+            <span class="achieve-tag">OpenCV / MediaPipe</span>
+          </div>
+        </div>
+
+        <div class="exp-item fade-up">
+          <div class="exp-dot"></div>
+          <div class="exp-period">Jun 2023 — Aug 2023</div>
+          <div class="exp-role">AI Research Intern</div>
+          <div class="exp-company">@ <span>IBM SkillsBuild Program</span></div>
+          <p class="exp-desc">
+            Worked on a real-time parking management system using deep learning (YOLO), computer vision, IoT,
+            and predictive analytics to detect and forecast parking spot availability. System achieved 94%+
+            accuracy in detecting occupied vs vacant slots, reducing driver search time significantly.
+          </p>
+          <div class="exp-achievements">
+            <span class="achieve-tag">YOLO Object Detection</span>
+            <span class="achieve-tag">94%+ accuracy</span>
+            <span class="achieve-tag">IoT Integration</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════
+       SECTION 05 — EDUCATION
+  ══════════════════════════════════ -->
+  <section id="education">
+    <div class="container">
+      <div class="section-label">// 05 — Academia</div>
+      <h2 class="section-title">Education</h2>
+      <div class="divider"></div>
+
+      <div class="edu-grid">
+
+        <div class="edu-card fade-up">
+          <div class="edu-year">2020 — 2024</div>
+          <div class="edu-degree">B.E. — Artificial Intelligence and Data Science</div>
+          <div class="edu-school">🏛️ SPPU · VPKBIET Baramati · CGPA: 8.38 / 10</div>
+          <p class="edu-desc">
+            Completed Bachelor of Engineering in AI and Data Science with strong foundation in machine learning,
+            data analysis, and deep learning. Hands-on experience with predictive modeling, computer vision, and NLP.
+            Proficient in Python, TensorFlow, and SQL.
+          </p>
+        </div>
+
+        <div class="edu-card fade-up">
+          <div class="edu-year">2025 — 2026</div>
+          <div class="edu-degree">Microsoft Certified: Azure AI Engineer Associate (AI-102)</div>
+          <div class="edu-school">🎓 Microsoft</div>
+          <p class="edu-desc">
+            Earned Microsoft AI-102 certification — expertise in designing and implementing AI solutions on Azure
+            including Azure Cognitive Services, Azure OpenAI, and Azure AI Search. Covers NLP, computer vision,
+            and conversational AI in cloud environments.
+          </p>
+        </div>
+
+        <div class="edu-card fade-up">
+          <div class="edu-year">2024</div>
+          <div class="edu-degree">Generative AI with LangChain &amp; Hugging Face</div>
+          <div class="edu-school">🎓 Udemy</div>
+          <p class="edu-desc">
+            Hands-on certification covering transformer architectures, RAG, MCP, Multi-agent systems,
+            PEFT methods (LoRA, QLoRA), RLHF, and production deployment of large language models.
+          </p>
+        </div>
+
+        <div class="edu-card fade-up">
+          <div class="edu-year">2020</div>
+          <div class="edu-degree">H.S.C. Science</div>
+          <div class="edu-school">🏛️ Tuljaram Chaturchand College, Baramati · 70%</div>
+          <p class="edu-desc">
+            Completed HSC in Science with a focus on computer fundamentals. Gained exposure to basic programming
+            concepts, programming languages, and operating systems. Built a strong foundation in logical thinking
+            and problem-solving.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════
+       FOOTER
+  ══════════════════════════════════ -->
+  <footer>
+  <div class="container">
+    <div class="footer-inner">
+      
+      <!-- Left Section -->
+      <div class="footer-left">
+        <span class="footer-copy">© 2025 Gaurav Kumbhar | GenAI Engineer</span>
+        <span class="footer-copy">Let's build something impactful together 🚀</span>
+      </div>
+
+      <!-- Right Section -->
+      <div class="footer-socials">
+        <a class="footer-social" href="https://github.com/gauravkumbhar5344" target="_blank">GitHub</a>
+        <a class="footer-social" href="https://linkedin.com/in/gaurav-kumbhar-1b814921b" target="_blank">LinkedIn</a>
+        <a class="footer-social" href="https://wa.me/7218824969" target="_blank">WhatsApp</a>
+        <a class="footer-social"
+           href="mailto:kgaurav5344@gmail.com"
+           onclick="window.open('https://mail.google.com/mail/?view=cm&fs=1&to=kgaurav5344@gmail.com','_blank')">Email</a>
+      </div>
+
+    </div>
+  </div>
+</footer>
+
+  <!-- JavaScript -->
+  <script src="main_groq.js" defer></script>
+
+</body>
+</html>
